@@ -1,0 +1,49 @@
+model:
+  path: models/detector/best_ok.pt
+
+detection:
+  conf_threshold: 0.25
+  imgsz: 960
+  bbox_expand_x: 0.12
+  bbox_expand_y: 0.18
+  bbox_min_pad_px: 8
+
+ocr:
+  languages: ["en"]
+  gpu: false
+  allowlist: "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+  min_confidence: 0.20
+  ensemble_variants: ["base", "gray", "clahe", "adaptive", "adaptive_inv", "upscale"]
+
+external_ocr:
+  enabled: false
+  provider: ocr_space
+  api_key_env: OCR_SPACE_API_KEY
+  timeout_seconds: 12
+
+regex:
+  default: "^[A-Z0-9-]{4,12}$"
+  car: "^[A-Z0-9-]{4,12}$"
+  bike: "^[A-Z0-9-]{4,12}$"
+
+learning:
+  enabled: true
+  min_samples_for_rules: 5
+  min_pair_count: 2
+  default_char_map:
+    O: "0"
+    Q: "0"
+    I: "1"
+    L: "1"
+    S: "5"
+    B: "8"
+    G: "6"
+    Z: "2"
+
+paths:
+  raw_images: data/raw_images
+  plate_crops: data/plate_crops
+  annotations: data/annotations
+  manifest: data/manifest.csv
+  dashboard: stats/dashboard.json
+  learning_state: stats/learning_state.json

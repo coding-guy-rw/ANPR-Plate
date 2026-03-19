@@ -1,0 +1,17 @@
+{
+  "uuid": "1b35da9b-9bce-4c36-874e-968029fd76eb",
+  "timestamp": "2026-03-03T17:34:39.079725+00:00",
+  "vehicle_type": "bike",
+  "bbox_xyxy": [
+    184,
+    57,
+    430,
+    383
+  ],
+  "det_conf": 0.5058733820915222,
+  "ocr_conf": 0.7375667002204775,
+  "predicted_text": "RC",
+  "corrected_text": "RC395K",
+  "image_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/raw_images/1b35da9b-9bce-4c36-874e-968029fd76eb.jpg",
+  "crop_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/plate_crops/1b35da9b-9bce-4c36-874e-968029fd76eb.jpg"
+}

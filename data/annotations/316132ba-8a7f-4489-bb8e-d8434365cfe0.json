@@ -1,0 +1,17 @@
+{
+  "uuid": "316132ba-8a7f-4489-bb8e-d8434365cfe0",
+  "timestamp": "2026-03-03T17:55:04.406966+00:00",
+  "vehicle_type": "car",
+  "bbox_xyxy": [
+    235,
+    201,
+    350,
+    234
+  ],
+  "det_conf": 0.797579824924469,
+  "ocr_conf": 0.9764205738846817,
+  "predicted_text": "RAD788D",
+  "corrected_text": "RAD788D",
+  "image_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/raw_images/316132ba-8a7f-4489-bb8e-d8434365cfe0.jpg",
+  "crop_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/plate_crops/316132ba-8a7f-4489-bb8e-d8434365cfe0.jpg"
+}

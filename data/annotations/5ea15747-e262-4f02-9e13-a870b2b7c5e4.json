@@ -1,0 +1,17 @@
+{
+  "uuid": "5ea15747-e262-4f02-9e13-a870b2b7c5e4",
+  "timestamp": "2026-03-10T11:32:13.881809+00:00",
+  "vehicle_type": "car",
+  "bbox_xyxy": [
+    209,
+    170,
+    394,
+    224
+  ],
+  "det_conf": 0.7179780602455139,
+  "ocr_conf": 0.8854064961805624,
+  "predicted_text": "LR33TEB",
+  "corrected_text": "LR33TEE",
+  "image_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/raw_images/5ea15747-e262-4f02-9e13-a870b2b7c5e4.jpg",
+  "crop_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/plate_crops/5ea15747-e262-4f02-9e13-a870b2b7c5e4.jpg"
+}

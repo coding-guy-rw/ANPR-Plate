@@ -1,0 +1,99 @@
+{
+  "total_samples": 14,
+  "accuracy": 28.57,
+  "per_vehicle_type": {
+    "bike": {
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "car": {
+      "total": 12,
+      "accuracy": 33.33
+    }
+  },
+  "top_ocr_confusions": [
+    {
+      "pair": "_->5",
+      "count": 5
+    },
+    {
+      "pair": "_->3",
+      "count": 4
+    },
+    {
+      "pair": "_->9",
+      "count": 4
+    },
+    {
+      "pair": "_->K",
+      "count": 4
+    },
+    {
+      "pair": "P->R",
+      "count": 1
+    },
+    {
+      "pair": "R->A",
+      "count": 1
+    },
+    {
+      "pair": "A->D",
+      "count": 1
+    },
+    {
+      "pair": "D->7",
+      "count": 1
+    },
+    {
+      "pair": "7->8",
+      "count": 1
+    },
+    {
+      "pair": "8->D",
+      "count": 1
+    },
+    {
+      "pair": "D->_",
+      "count": 1
+    },
+    {
+      "pair": "B->E",
+      "count": 1
+    },
+    {
+      "pair": "A->C",
+      "count": 1
+    },
+    {
+      "pair": "C->3",
+      "count": 1
+    },
+    {
+      "pair": "7->9",
+      "count": 1
+    },
+    {
+      "pair": "9->5",
+      "count": 1
+    },
+    {
+      "pair": "7->K",
+      "count": 1
+    },
+    {
+      "pair": "6->G",
+      "count": 1
+    },
+    {
+      "pair": "_->T",
+      "count": 1
+    },
+    {
+      "pair": "1->I",
+      "count": 1
+    }
+  ],
+  "learning_samples": 14,
+  "learned_char_map_size": 0,
+  "updated_at": "2026-03-10T11:41:16.600676+00:00"
+}

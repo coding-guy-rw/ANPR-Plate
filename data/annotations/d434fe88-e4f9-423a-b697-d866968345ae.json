@@ -1,0 +1,17 @@
+{
+  "uuid": "d434fe88-e4f9-423a-b697-d866968345ae",
+  "timestamp": "2026-03-03T17:49:47.874102+00:00",
+  "vehicle_type": "car",
+  "bbox_xyxy": [
+    29,
+    129,
+    143,
+    202
+  ],
+  "det_conf": 0.6736744046211243,
+  "ocr_conf": 0.817392128715924,
+  "predicted_text": "CR",
+  "corrected_text": "GR856E",
+  "image_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/raw_images/d434fe88-e4f9-423a-b697-d866968345ae.jpg",
+  "crop_path": "C:/Users/Nziza Alan/Desktop/Project-Files/anpr_model/data/plate_crops/d434fe88-e4f9-423a-b697-d866968345ae.jpg"
+}
