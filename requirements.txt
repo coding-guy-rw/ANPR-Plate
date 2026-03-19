@@ -1,12 +1,13 @@
 streamlit
 fastapi
-uvicorn[standard]
+uvicorn
 python-multipart
 ultralytics
-easyocr
 opencv-python-headless
 numpy
 Pillow
 PyYAML
-torch
 requests
+torch==2.2.2
+torchvision==0.17.2
+easyocr==1.7.1
